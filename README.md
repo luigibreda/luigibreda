@@ -1,25 +1,73 @@
-<h1 align="center">Hi 👋, I'm Luigi Matheus Breda =)</h1>
-<h3 align="center">A passionate full-stack developer from Brasil!</h3>  
+<h1 align="center">Luigi Breda</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=luigibreda&label=Visitas+no+Perfil&color=brightgreen" alt="luigibreda" /> </p>
+<p align="center"><strong>Desenvolvedor full stack</strong> · .NET, Node.js, React, Python e Swift</p>
 
-- 🔭 Currently I am working on [K8BANK](https://k8bank.com.br)
-
-- Check out my resume on [LUIGI BREDA](https://luigibreda.github.io/)
-
-- 🌱 I’m currently learning **WEB3** and developing for Blockchain and others (Python, C#, Node, Express, SQL Server, MongoDB).
-
-- 💬 Ask me about **web3, .net, aspnet, webforms, nextjs, sqlserver, mongodb, php, cypress, react, python, mysql, and much more.**
-
-- 📫 How to reach me **luigimatheus@hotmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/luigibreda/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="luigi-matheus-34a42861" height="30" width="40" /></a>
-<a href="https://instagram.com/luigibredaa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="luigibredaa" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/luigibreda/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:luigimatheus@hotmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge" alt="Email"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://cordova.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_cordova/apache_cordova-icon.svg" alt="apachecordova" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ifttt.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/ifttt/ifttt-ar21.svg" alt="ifttt" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://ionicframework.com" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" alt="ionic" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> </p>
+Trabalho com tecnologia desde 2012. Comecei criando sites e cuidando de servidores Linux, passei por um sistema de ingressos e catracas para clubes de futebol e por contratos inteligentes em blockchain.
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=luigibreda&show_icons=true&locale=en&layout=compact" alt="luigibreda" /></p>
+Gosto de pegar um problema real e levar até o fim, da regra de negócio à tela. Hoje isso vai de apps nativos para Mac a automações com IA e serviços com fila.
+
+## Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Trade Widget</h3>
+      <p>App de Mac que mostra preços e posições da Binance e da Hyperliquid ao vivo, em um painel sempre visível e na barra de menu. Reconecta sozinho quando a conexão cai e guarda as chaves no Keychain. Sem dependências externas e com 46 testes.</p>
+      <p><code>Swift 6</code> <code>WebSocket</code> <code>macOS</code></p>
+      <p><sub>Código privado</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>FluxTV</h3>
+      <p>Player de IPTV nativo para Mac, com guia de programação, favoritos e busca. Usa dois motores de vídeo e lê direto um controle Bluetooth que o macOS não reconhece.</p>
+      <p><code>SwiftUI</code> <code>AVPlayer</code> <code>FFmpeg</code></p>
+      <p><sub>Código privado</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>ClipsProject</h3>
+      <p>Produz vídeos verticais com IA, do roteiro à legenda, com voz e transcrição rodando no próprio computador. Cada etapa pode ser retomada, e nada é publicado sem aprovação.</p>
+      <p><code>Python</code> <code>FFmpeg</code> <code>IA</code></p>
+      <p><sub>Código privado</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>BOTO</h3>
+      <p>Backtest de ações da B3 que testa a estratégia fora da amostra, desconta os custos e compara com o CDI. A conclusão foi que a estratégia não compensa, e o projeto mostra por quê. Tem 46 testes.</p>
+      <p><code>Python</code> <code>Backtest</code> <code>B3</code></p>
+      <p><sub>Código privado</sub></p>
+    </td>
+  </tr>
+</table>
+
+### Com código aberto
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/luigibreda/AMBEV-OrderService">Serviço de pedidos</a></h3>
+      <p>Desafio técnico: receber até 200 mil pedidos por dia sem gravar pedido duplicado. No teste local, passou de 22 pedidos por segundo, cerca de 10 vezes a média pedida.</p>
+      <p><code>.NET</code> <code>CQRS</code> <code>RabbitMQ</code> <code>PostgreSQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/luigibreda/caixa-sniper">Caixa Sniper</a></h3>
+      <p>Lê as planilhas de imóveis à venda da Caixa e mostra tudo em uma tabela com filtros por cidade, bairro e modalidade de venda.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code></p>
+    </td>
+  </tr>
+</table>
+
+## Tecnologias
+
+| | |
+| :-- | :-- |
+| **Back-end** | C# e .NET, Node.js, Python |
+| **Front-end** | TypeScript, Angular, React, Next.js |
+| **Dados e filas** | PostgreSQL, SQL Server, MySQL, MongoDB, RabbitMQ |
+| **Apps para Mac** | Swift, SwiftUI |
+| **Infra** | Docker, Linux, Prometheus, Grafana |
+| **Blockchain** | Solidity, Hardhat, Truffle |
