@@ -7,9 +7,15 @@
   <a href="mailto:luigimatheus@hotmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge" alt="Email"></a>
 </p>
 
-Trabalho com tecnologia desde 2012. Comecei criando sites e cuidando de servidores Linux, passei por um sistema de ingressos e catracas para clubes de futebol e por contratos inteligentes em blockchain.
+## Minha história
 
-Gosto de pegar um problema real e levar até o fim, da regra de negócio à tela. Hoje isso vai de apps nativos para Mac a automações com IA e serviços com fila.
+**Comecei por causa de um jogo.** Ainda muito novo, aprendi sozinho a modelar mapas de Counter-Strike 1.6, depois a escrever scripts e a modificar servidores, como o Zombie XP. Por volta de 2012, eu era dono de um dos maiores servidores de CS 1.6, com site, fórum e comunidade. Linux, SSH, firewall e rede eu aprendi do jeito mais direto: se o servidor caísse, os jogadores reclamavam comigo.
+
+**Esse aprendizado virou profissão.** Entrei como estagiário na Prefeitura de Curitiba para trabalhar com redes e apoio técnico. Como já sabia PHP e MySQL, acabei criando portais e sistemas para a prefeitura.
+
+**Depois, os projetos cresceram.** Na Agência GELD, desenvolvi sites, aplicativos e sistemas para empresas de vários setores e coordenei o time de desenvolvimento. Na DSI Arena, trabalhei no sistema de ingressos, sócios e catracas de clubes como Paraná Clube, Joinville e Juventude. Em dia de jogo, não existe "volta mais tarde": a catraca tem que girar.
+
+**De lá para cá**, passei por blockchain, sistemas de alto volume, apps nativos para Mac e automações com IA. A tecnologia muda, mas o jeito é o mesmo de quando eu cuidava daquele servidor: entender o problema, aprender o que faltar e não largar até funcionar.
 
 ## Projetos em destaque
 
