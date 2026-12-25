@@ -7,15 +7,17 @@
   <a href="mailto:luigimatheus@hotmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge" alt="Email"></a>
 </p>
 
+**Meu primeiro ambiente de produção foi um servidor de Counter-Strike 1.6.** Eu era muito novo, aprendia sozinho e já tinha uma comunidade inteira conectada. Desde então, levo sistemas do servidor à tela.
+
 ## Minha história
 
-**Comecei por causa de um jogo.** Ainda muito novo, aprendi sozinho a modelar mapas de Counter-Strike 1.6, depois a escrever scripts e a modificar servidores, como o Zombie XP. Por volta de 2012, eu era dono de um dos maiores servidores de CS 1.6, com site, fórum e comunidade. Linux, SSH, firewall e rede eu aprendi do jeito mais direto: se o servidor caísse, os jogadores reclamavam comigo.
+**Comecei por causa de um jogo.** Primeiro eu modelava mapas. Depois vieram os scripts e os mods de servidor, como o ZMXP. Por volta de 2012, eu era dono de um dos maiores servidores de CS 1.6 da época, com site, fórum e comunidade. Linux, SSH, firewall e rede ficavam por minha conta.
 
-**Esse aprendizado virou profissão.** Entrei como estagiário na Prefeitura de Curitiba para trabalhar com redes e apoio técnico. Como já sabia PHP e MySQL, acabei criando portais e sistemas para a prefeitura.
+**O que aprendi ali virou profissão.** Entrei como estagiário na Prefeitura de Curitiba, onde aprendi muito sobre redes e tive contato com programação de verdade, em Flash e Java. O PHP e o MySQL que eu já conhecia viraram portais e sistemas para a prefeitura.
 
-**Depois, os projetos cresceram.** Na Agência GELD, desenvolvi sites, aplicativos e sistemas para empresas de vários setores e coordenei o time de desenvolvimento. Na DSI Arena, trabalhei no sistema de ingressos, sócios e catracas de clubes como Paraná Clube, Joinville e Juventude. Em dia de jogo, não existe "volta mais tarde": a catraca tem que girar.
+**Depois, os projetos cresceram.** Na Agência GELD fiz de tudo: sites, aplicativos e sistemas para empresas de vários setores. Na DSI Arena, trabalhei no sistema de ingressos, sócios e catracas de clubes como Paraná Clube, Joinville e Juventude. Em dia de jogo não existe "volta mais tarde": a catraca tem que girar.
 
-**De lá para cá**, passei por blockchain, sistemas de alto volume, apps nativos para Mac e automações com IA. A tecnologia muda, mas o jeito é o mesmo de quando eu cuidava daquele servidor: entender o problema, aprender o que faltar e não largar até funcionar.
+**De lá para cá**, passei por blockchain, serviços com fila, apps nativos para Mac e automações com IA. A tecnologia muda, mas o jeito é o mesmo de quando eu cuidava daquele servidor: entender o problema, aprender o que faltar e não largar até funcionar.
 
 ## Projetos em destaque
 
